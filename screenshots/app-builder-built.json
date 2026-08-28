@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Cowl",
+      "hasCanvas": false,
+      "bodyTextLen": 1412,
+      "bodyTextHash": "a1904a9316de80d9d5aea3ff1bc211a35769b5466a11b1e565d18b1db9344887",
+      "bodyTextPrefix": "Cowl WEATHER HOOD A printable cowl for the Ring on your brick wa",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Cowl",
+      "hasCanvas": false,
+      "bodyTextLen": 1362,
+      "bodyTextHash": "41fe621710d40b0c2a782ef3d6a25910106a0665bc05ae56e0417c204b5bdb05",
+      "bodyTextPrefix": "Cowl WEATHER HOOD LOADING STAGE NOT A BOX. A COWL. Hang a weathe",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

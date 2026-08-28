@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #12110f;
+  --color-elevated: #181714;
+  --color-surface: #211f1b;
+  --color-stage: #1a1815;
+  --color-foreground: #f0ece4;
+  --color-muted: #9a9388;
+  --color-subtle: #6f6a63;
+  --color-primary: #c5c0b5;
+  --color-primary-foreground: #12110f;
+  --color-secondary: #211f1b;
+  --color-secondary-foreground: #f0ece4;
+  --color-accent: #6b8f7a;
+  --color-accent-foreground: #0f1612;
+  --color-border: color-mix(in oklab, #f0ece4 12%, transparent);
+  --color-border-strong: color-mix(in oklab, #f0ece4 22%, transparent);
+  --color-ring: #c5c0b5;
+  --color-ok: #8faf96;
+  --color-warn: #c4a574;
+  --color-danger: #c07a6a;
+
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --motion-micro: 80ms;
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-foreground);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
